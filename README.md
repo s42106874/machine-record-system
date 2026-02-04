@@ -42,4 +42,3 @@
 此專案已移除所有敏感個人資訊與公司特定路徑設定，改為動態偵測機制。附件照片將自動依照 `類型/年-月` 進行分類儲存，方便維護。
 
 ---
-Created by SGS TC IT | Powered by Antigravity AI
