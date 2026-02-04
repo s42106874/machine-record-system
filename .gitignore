@@ -1,0 +1,23 @@
+# Git ignore
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+build/
+dist/
+*.spec
+.vscode/
+.idea/
+
+# Data and Logs
+data/
+backups/
+*.db
+*.log
+
+# Sensitive Files
+*.env
+config.ini
+!example_config.ini
