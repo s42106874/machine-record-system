@@ -1,5 +1,10 @@
 # Machine Management & Record System (機台紀錄系統)
 
+![主畫面](docs/screenshot.png)
+
+（畫面中為示範資料）
+
+
 一個基於 Python 和 CustomTkinter 開發的現代化桌面應用程式，專為 IT 資產管理設計，支持交機、換機與報廢紀錄的完整追蹤。
 
 ## 🌟 核心特色
